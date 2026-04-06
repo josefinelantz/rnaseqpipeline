@@ -5,5 +5,8 @@ results/
 .DS_Store
 testing/
 testing*
+test_results/
+*.html
+*.zip
 *.pyc
 null/
